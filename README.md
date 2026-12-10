@@ -44,13 +44,13 @@ A MyCase.ai.in account, registered at **<https://mycase.ai.in>**. During the bet
 
 1. Open MyCase.ai.in in Claude's connector directory: <https://claude.ai/directory/mycase-indian-legal-cases>.
    Or, inside Claude, go to **Customize → Connectors** and search **"MyCase.ai.in"**.
-2. Click **Add** / **Connect** and sign in with your invited account.
+2. Click **Add** / **Connect** and sign in with your MyCase.ai.in account.
 
 This works in Claude on the web, on mobile and in the Claude Desktop app. [Full steps](docs/connect-claude.md)
 
 ## Connect to ChatGPT
 
-In ChatGPT, open **Apps** (some accounts show **Plugins**) and search **"MyCase.ai.in"**. Then connect and sign in with your invited account. [Full steps](docs/connect-chatgpt.md)
+In ChatGPT, open **Apps** (some accounts show **Plugins**) and search **"MyCase.ai.in"**. Then connect and sign in with your MyCase.ai.in account. [Full steps](docs/connect-chatgpt.md)
 
 ---
 
