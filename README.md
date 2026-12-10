@@ -64,6 +64,10 @@ This works in Claude on the web, on mobile and in the Claude Desktop app. [Full 
 
 [Full steps](docs/connect-chatgpt.md)
 
+## Official MCP Registry
+
+Also listed on the official MCP Registry as **`in.ai.mycase/mycase`**: [registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=in.ai.mycase).
+
 ---
 
 ## Try asking
