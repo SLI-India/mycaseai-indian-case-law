@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, billing or private questions
+    url: https://mycase.ai.in
+    about: Please write to support@mycase.ai.in. Never post client or personal details in a public issue.
+  - name: Security problem
+    url: https://mycase.ai.in
+    about: Please don't open a public issue. Write to support@mycase.ai.in with the subject "Security".

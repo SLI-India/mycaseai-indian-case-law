@@ -1,0 +1,20 @@
+# Safety net: this repository is documentation only. Nothing below should ever be here.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+*token*
+*.sqlite
+*.db
+*.csv
+*.jsonl
+*.log
+.mcpregistry_*
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db

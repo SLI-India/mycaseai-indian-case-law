@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sli-india.github.io/mycaseai-indian-case-law/sitemap.xml

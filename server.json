@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.ai.mycase/mycase",
+  "title": "MyCase.ai.in: Indian case law",
+  "description": "Find Indian Supreme Court and High Court judgments that match your situation, and see how similar cases were decided.",
+  "version": "1.1.2",
+  "websiteUrl": "https://mycase.ai.in",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mycase.ai.in/mcp"
+    }
+  ]
+}
