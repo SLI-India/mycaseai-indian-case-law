@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="MyCase.ai.in logo" width="160"></p>
+
 # MyCase.ai.in: Indian Case Law for Claude and ChatGPT (MCP server)
 
 **MyCase.ai.in brings Indian case law into your AI assistant.** Ask a legal question in plain words, and MyCase.ai.in finds **Supreme Court of India and High Court judgments** that match your situation. It shows how similar cases were decided, and why. It works inside **Claude** and **ChatGPT** as a connector (MCP server).
