@@ -14,6 +14,14 @@ Tell MyCase.ai.in your legal problem the way you'd tell a friend, with no legal 
 
 Points are tied to the judgments it found and cited by case number (CNR), so you can look each one up on the public eCourts record. It describes how similar cases were decided rather than giving a win percentage.
 
+## What you can ask it to do
+
+- **Find cases like mine.** Describe your situation and get the Supreme Court and High Court judgments closest to it.
+- **Assess my position.** Strengths and weaknesses for your side, what each side argued in similar cases, and how those cases ended.
+- **Explain a judgment.** A plain-English summary of any case it found: the facts, the question before the court, and what was decided.
+- **See who relied on a judgment.** Which later cases cite it, so you can tell whether courts still follow it.
+- **Look up a specific case.** Give the case number (CNR) and read that judgment's details.
+
 ## Who uses MyCase.ai.in
 
 | You are | MyCase.ai.in helps you |
@@ -65,6 +73,15 @@ This works in Claude on the web, on mobile and in the Claude Desktop app. [Full 
 - *"A buyer's cheque bounced. What do courts look at under Section 138?"*
 
 [More example questions →](docs/example-questions.md)
+
+## Tips for better results
+
+- **Describe what happened in plain words,** the way you'd tell a friend.
+- **Say which State or High Court** your matter is in.
+- **Say whose side you are on:** you, or the other party.
+- **Include the key facts:** dates, amounts, and what was signed, paid or said.
+- **You don't need to name the law.** Describe the facts and let it find the law that applies.
+- **Ask follow-up questions,** such as "tell me more about the second case" or "what did the other side argue?"
 
 ## Help and feedback
 
