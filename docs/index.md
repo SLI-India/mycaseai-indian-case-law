@@ -15,7 +15,7 @@ MyCase.ai.in works inside **Claude** and **ChatGPT**.
 - [Connect MyCase.ai.in to ChatGPT](connect-chatgpt.html)
 - [Example questions](example-questions.html)
 - [Frequently asked questions](faq.html)
-- [Request an invite](https://mycase.ai.in/request-invite)
+- [Register at mycase.ai.in](https://mycase.ai.in)
 
 ### Who it's for
 

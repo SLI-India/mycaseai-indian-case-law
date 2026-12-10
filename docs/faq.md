@@ -18,7 +18,7 @@ Yes. Every case comes with its court case number (CNR), so you can look the judg
 Claude (web, mobile and Desktop) and ChatGPT.
 
 **Do I need an account?**
-Yes. Access is by invite: request one at <https://mycase.ai.in/request-invite>.
+Yes, a MyCase.ai.in account, registered at <https://mycase.ai.in>. During the beta, new accounts are approved by hand before first use.
 
 **Is the source code available?**
 No. MyCase.ai.in is a hosted service. This repository holds documentation and support only, and you don't need anything here to use MyCase.ai.in.

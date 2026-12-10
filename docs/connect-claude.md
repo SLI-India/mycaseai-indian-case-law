@@ -4,7 +4,7 @@ title: "Connect MyCase.ai.in to Claude: Indian case law connector"
 description: "How to add MyCase.ai.in to Claude on web, mobile or Desktop and search Supreme Court and High Court judgments from your chats."
 ---
 
-Access is by invite. Request one at <https://mycase.ai.in/request-invite>.
+You need a MyCase.ai.in account, registered at <https://mycase.ai.in>. During the beta, new accounts are approved by hand before first use.
 
 ## From the directory
 1. Open <https://claude.ai/directory/mycase-indian-legal-cases>.

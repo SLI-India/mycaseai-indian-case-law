@@ -2,31 +2,33 @@
 
 # MyCase.ai.in: Indian Case Law for Claude and ChatGPT (MCP server)
 
-**MyCase.ai.in brings Indian case law into your AI assistant.** Ask a legal question in plain words, and MyCase.ai.in finds **Supreme Court of India and High Court judgments** that match your situation. It shows how similar cases were decided, and why. It works inside **Claude** and **ChatGPT** as a connector (MCP server).
+**Understand your legal position before you walk into court.**
 
-Built for **advocates, law firms, law students and anyone with a legal problem in India**.
+Tell MyCase.ai.in your legal problem the way you'd tell a friend, with no legal jargon needed. It searches judgments of the **Supreme Court of India and the High Courts** for the cases that match your situation, then does the reading for you: how similar cases were decided and why, what each side argued, and the strengths and weaknesses they reveal for your position. It works inside **Claude** and **ChatGPT** as a connector (MCP server).
 
 [Connect to Claude](#connect-to-claude) · [Connect to ChatGPT](#connect-to-chatgpt) · [Example questions](docs/example-questions.md) · [FAQ](docs/faq.md) · [Website](https://mycase.ai.in)
 
 ---
 
-## What MyCase.ai.in does
+## Grounded in real judgments
 
-- **Find judgments that match your facts.** It searches judgments of the Supreme Court of India and the High Courts, so you don't have to guess at keywords.
-- **See how similar cases were decided.** Who won, what each side argued, and what the court relied on.
-- **Know your strengths and weaknesses.** You get a view of your position grounded in real decided cases.
-- **Cite with confidence.** Every case comes with its court case number (CNR), so you can read and check the judgment yourself.
-- **Old and new criminal laws.** Ask about the IPC or the Bharatiya Nyaya Sanhita (BNS), the CrPC or the BNSS.
-
-> MyCase.ai.in gives legal research grounded in public Indian court judgments. It is **not legal advice**. Verify against the judgment and the current law, and consult an advocate about your matter.
+Points are tied to the judgments it found and cited by case number (CNR), so you can look each one up on the public eCourts record. It describes how similar cases were decided rather than giving a win percentage.
 
 ## Who uses MyCase.ai.in
 
 | You are | MyCase.ai.in helps you |
 |---|---|
-| **An advocate or law firm** | find precedents for a brief, check how a High Court reads a section, and prepare for the other side's arguments |
-| **A law student** | research moot problems and case analyses, and see which judgments courts rely on |
-| **Someone with a legal problem** | understand how courts have treated situations like yours before you meet a lawyer |
+| **A member of the public** | You don't need to know the law. Get a clear picture of your legal issue and your position, and see how courts decided matters like yours, so you are better prepared before you meet a lawyer. |
+| **A law student or researcher** | Prepare your research, moots and case analyses, and see how courts have actually ruled across courts and decades. |
+| **An advocate or law firm** | Find precedents for a brief, check how a High Court reads a section, and prepare for the other side's arguments. |
+
+## Coverage
+
+Supreme Court judgments from 1950, and High Court judgments from 2000 from 24 of the 25 High Courts (the Delhi High Court is not yet included). The collection keeps growing.
+
+## Limitations
+
+MyCase.ai.in is research, **not legal advice**. It only reads; it cannot file anything or contact anyone. It helps you ask better questions and make better-informed decisions, alongside a qualified advocate.
 
 ## Areas people ask about
 
@@ -34,9 +36,9 @@ Bail and anticipatory bail · cheque bounce (Section 138 NI Act) · NDPS bail ·
 
 ---
 
-## Getting access
+## What you need
 
-Access is by invite. Request one at **<https://mycase.ai.in/request-invite>**.
+A MyCase.ai.in account, registered at **<https://mycase.ai.in>**. During the beta, new accounts are approved by hand before first use.
 
 ## Connect to Claude
 
