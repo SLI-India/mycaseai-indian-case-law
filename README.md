@@ -50,7 +50,11 @@ This works in Claude on the web, on mobile and in the Claude Desktop app. [Full 
 
 ## Connect to ChatGPT
 
-In ChatGPT, open **Apps** (some accounts show **Plugins**) and search **"MyCase.ai.in"**. Then connect and sign in with your MyCase.ai.in account. [Full steps](docs/connect-chatgpt.md)
+1. Open MyCase.ai.in in ChatGPT's app directory.
+   Or, inside ChatGPT, go to **Apps** (some accounts show **Plugins**) and search **"MyCase.ai.in"**.
+2. Click **Connect** and sign in with your MyCase.ai.in account.
+
+[Full steps](docs/connect-chatgpt.md)
 
 ---
 
